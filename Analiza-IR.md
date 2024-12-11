@@ -19,12 +19,15 @@ Topologia:
 [Temat-3-otwarte-domkniete.pdf](https://github.com/user-attachments/files/18094888/Temat-3-otwarte-domkniete.pdf)
 [Temat-3-przestrzen-metryczna.pdf](https://github.com/user-attachments/files/18094889/Temat-3-przestrzen-metryczna.pdf)
 
+Pochodne:
 [Temat-4-Hospital-Taylor.pdf](https://github.com/user-attachments/files/18094861/Temat-4-Hospital-Taylor.pdf)
 [Temat-4-funkcje-pierwotne.pdf](https://github.com/user-attachments/files/18094885/Temat-4-funkcje-pierwotne.pdf)
 [Temat-4-rozniczkowanie-twierdzenia-podstawowe.pdf](https://github.com/user-attachments/files/18094918/Temat-4-rozniczkowanie-twierdzenia-podstawowe.pdf)
 
+Całki:
 [Temat5-calka-Riemanna.pdf](https://github.com/user-attachments/files/18094920/Temat5-calka-Riemanna.pdf)
 [Temat5-calka-Riemanna-niewlasciwa.pdf](https://github.com/user-attachments/files/18094922/Temat5-calka-Riemanna-niewlasciwa.pdf)
 
+Ciągi funkcyjne i szeregi potęgowe:
 [Temat-6-ciagi-funkcyjne.pdf](https://github.com/user-attachments/files/18094919/Temat-6-ciagi-funkcyjne.pdf)
 [Temat-7-szeregi-potegowe.pdf](https://github.com/user-attachments/files/18094923/Temat-7-szeregi-potegowe.pdf)
