@@ -1,4 +1,4 @@
-Tutaj są ładne notatki autorstwa prof. Katarzyny Grabowskiej z Algebry IR (wykład). 
+Tutaj są ładne notatki autorstwa prof. Katarzyny Grabowskiej z Algebry IR (wykład), z przyczyn bliżej nieznanych numeracja plików jest dziurawa, a 9 została skazana na potępienie. Same notatki są (chyba) kompletne 
 
 
 [Notatki-do-wykladu-1.pdf](https://github.com/user-attachments/files/18080508/Notatki-do-wykladu-1.pdf)
