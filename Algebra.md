@@ -1,1 +1,0 @@
-Łapcie notatki z algebry
