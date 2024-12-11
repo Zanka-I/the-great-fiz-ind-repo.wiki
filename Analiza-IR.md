@@ -1,5 +1,6 @@
 Tutaj leci seria notatek z Analizy IR, również od prof. Grabowskiej. Uwaga, pliki nie są po kolei!
 
+[Temat-1-1.pdf](https://github.com/user-attachments/files/18095054/Temat-1-1.pdf)
 
 [Temat-2-szeregi-liczbowe-tex.pdf](https://github.com/user-attachments/files/18094824/Temat-2-szeregi-liczbowe-tex.pdf)
 [Temat-2-szeregi-liczbowe.pdf](https://github.com/user-attachments/files/18094863/Temat-2-szeregi-liczbowe.pdf)
