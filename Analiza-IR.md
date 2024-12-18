@@ -31,3 +31,8 @@ Całki:
 Ciągi funkcyjne i szeregi potęgowe:
 [Temat-6-ciagi-funkcyjne.pdf](https://github.com/user-attachments/files/18094919/Temat-6-ciagi-funkcyjne.pdf)
 [Temat-7-szeregi-potegowe.pdf](https://github.com/user-attachments/files/18094923/Temat-7-szeregi-potegowe.pdf)
+
+Dodakowo jest też jeden spójny plik 
+[APznzaalN-obhvUeyDBwBE15TCjv_A4LUvykkweC_lhPnxSOvc7wXIijIuhst3HJq64fuah0vuf1oEk9MkTv9OOJHjP-Q4S3NMAoqAwaRSjQIfVUQr_7vnGk6Cwu35MH4eyRS5lJukuiQ52eB5VxKzrUUkAr1XMOypVdMKlBp_uAzSBXR-CkeJqXmISF5gTR20DcXvRYAjTM2j7CY1_j7a.pdf](https://github.com/user-attachments/files/18186374/APznzaalN-obhvUeyDBwBE15TCjv_A4LUvykkweC_lhPnxSOvc7wXIijIuhst3HJq64fuah0vuf1oEk9MkTv9OOJHjP-Q4S3NMAoqAwaRSjQIfVUQr_7vnGk6Cwu35MH4eyRS5lJukuiQ52eB5VxKzrUUkAr1XMOypVdMKlBp_uAzSBXR-CkeJqXmISF5gTR20DcXvRYAjTM2j7CY1_j7a.pdf)
+
+
