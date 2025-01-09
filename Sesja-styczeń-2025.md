@@ -1,4 +1,5 @@
 Linki do moich zeszytów (nie biorę odpowiedzialności za to co tu piszę)
+
 zadanka z mechaniki
 https://web.goodnotes.com/s/yE8mNJBqbkHhXIPsWtfMXa
 zadanka z analizy
